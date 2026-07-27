@@ -1,0 +1,7 @@
+com.example.gpstracker.app-pngs-0 /data/data/com.termux/files/home/GPS-Tracker/app/build/generated/res/pngs/debug
+com.example.gpstracker.app-resValues-1 /data/data/com.termux/files/home/GPS-Tracker/app/build/generated/res/resValues/debug
+com.example.gpstracker.app-packageDebugResources-2 /data/data/com.termux/files/home/GPS-Tracker/app/build/intermediates/incremental/debug/packageDebugResources/merged.dir
+com.example.gpstracker.app-packageDebugResources-3 /data/data/com.termux/files/home/GPS-Tracker/app/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
+com.example.gpstracker.app-debug-4 /data/data/com.termux/files/home/GPS-Tracker/app/build/intermediates/merged_res/debug/mergeDebugResources
+com.example.gpstracker.app-debug-5 /data/data/com.termux/files/home/GPS-Tracker/app/src/debug/res
+com.example.gpstracker.app-main-6 /data/data/com.termux/files/home/GPS-Tracker/app/src/main/res

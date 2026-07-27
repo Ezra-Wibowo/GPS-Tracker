@@ -1,0 +1,46 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.gpstracker"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="23"
+9        android:targetSdkVersion="35" />
+10
+11    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+11-->/data/data/com.termux/files/home/GPS-Tracker/app/src/main/AndroidManifest.xml:3:1-74
+11-->/data/data/com.termux/files/home/GPS-Tracker/app/src/main/AndroidManifest.xml:3:18-72
+12    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+12-->/data/data/com.termux/files/home/GPS-Tracker/app/src/main/AndroidManifest.xml:4:1-76
+12-->/data/data/com.termux/files/home/GPS-Tracker/app/src/main/AndroidManifest.xml:4:18-74
+13    <uses-permission android:name="android.permission.INTERNET" />
+13-->/data/data/com.termux/files/home/GPS-Tracker/app/src/main/AndroidManifest.xml:5:1-62
+13-->/data/data/com.termux/files/home/GPS-Tracker/app/src/main/AndroidManifest.xml:5:18-60
+14
+15    <application
+15-->/data/data/com.termux/files/home/GPS-Tracker/app/src/main/AndroidManifest.xml:7:1-21:15
+16        android:debuggable="true"
+17        android:extractNativeLibs="false"
+18        android:theme="@style/AppTheme" >
+18-->/data/data/com.termux/files/home/GPS-Tracker/app/src/main/AndroidManifest.xml:8:5-36
+19        <activity
+19-->/data/data/com.termux/files/home/GPS-Tracker/app/src/main/AndroidManifest.xml:10:5-19:16
+20            android:name="com.example.gpstracker.MainActivity"
+20-->/data/data/com.termux/files/home/GPS-Tracker/app/src/main/AndroidManifest.xml:11:9-37
+21            android:exported="true" >
+21-->/data/data/com.termux/files/home/GPS-Tracker/app/src/main/AndroidManifest.xml:12:9-32
+22            <intent-filter>
+22-->/data/data/com.termux/files/home/GPS-Tracker/app/src/main/AndroidManifest.xml:14:9-17:25
+23                <action android:name="android.intent.action.MAIN" />
+23-->/data/data/com.termux/files/home/GPS-Tracker/app/src/main/AndroidManifest.xml:15:13-64
+23-->/data/data/com.termux/files/home/GPS-Tracker/app/src/main/AndroidManifest.xml:15:21-62
+24
+25                <category android:name="android.intent.category.LAUNCHER" />
+25-->/data/data/com.termux/files/home/GPS-Tracker/app/src/main/AndroidManifest.xml:16:13-72
+25-->/data/data/com.termux/files/home/GPS-Tracker/app/src/main/AndroidManifest.xml:16:23-70
+26            </intent-filter>
+27        </activity>
+28    </application>
+29
+30</manifest>

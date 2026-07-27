@@ -1,0 +1,57 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /data/data/com.termux/files/home/GPS-Tracker/app/src/main/AndroidManifest.xml:1:1-23:12
+INJECTED from /data/data/com.termux/files/home/GPS-Tracker/app/src/main/AndroidManifest.xml:1:1-23:12
+INJECTED from /data/data/com.termux/files/home/GPS-Tracker/app/src/main/AndroidManifest.xml:1:1-23:12
+INJECTED from /data/data/com.termux/files/home/GPS-Tracker/app/src/main/AndroidManifest.xml:1:1-23:12
+	package
+		INJECTED from /data/data/com.termux/files/home/GPS-Tracker/app/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /data/data/com.termux/files/home/GPS-Tracker/app/src/main/AndroidManifest.xml
+	android:versionCode
+		INJECTED from /data/data/com.termux/files/home/GPS-Tracker/app/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /data/data/com.termux/files/home/GPS-Tracker/app/src/main/AndroidManifest.xml:1:11-69
+uses-permission#android.permission.ACCESS_FINE_LOCATION
+ADDED from /data/data/com.termux/files/home/GPS-Tracker/app/src/main/AndroidManifest.xml:3:1-74
+	android:name
+		ADDED from /data/data/com.termux/files/home/GPS-Tracker/app/src/main/AndroidManifest.xml:3:18-72
+uses-permission#android.permission.ACCESS_COARSE_LOCATION
+ADDED from /data/data/com.termux/files/home/GPS-Tracker/app/src/main/AndroidManifest.xml:4:1-76
+	android:name
+		ADDED from /data/data/com.termux/files/home/GPS-Tracker/app/src/main/AndroidManifest.xml:4:18-74
+uses-permission#android.permission.INTERNET
+ADDED from /data/data/com.termux/files/home/GPS-Tracker/app/src/main/AndroidManifest.xml:5:1-62
+	android:name
+		ADDED from /data/data/com.termux/files/home/GPS-Tracker/app/src/main/AndroidManifest.xml:5:18-60
+application
+ADDED from /data/data/com.termux/files/home/GPS-Tracker/app/src/main/AndroidManifest.xml:7:1-21:15
+INJECTED from /data/data/com.termux/files/home/GPS-Tracker/app/src/main/AndroidManifest.xml:7:1-21:15
+	android:extractNativeLibs
+		INJECTED from /data/data/com.termux/files/home/GPS-Tracker/app/src/main/AndroidManifest.xml
+	android:theme
+		ADDED from /data/data/com.termux/files/home/GPS-Tracker/app/src/main/AndroidManifest.xml:8:5-36
+activity#com.example.gpstracker.MainActivity
+ADDED from /data/data/com.termux/files/home/GPS-Tracker/app/src/main/AndroidManifest.xml:10:5-19:16
+	android:exported
+		ADDED from /data/data/com.termux/files/home/GPS-Tracker/app/src/main/AndroidManifest.xml:12:9-32
+	android:name
+		ADDED from /data/data/com.termux/files/home/GPS-Tracker/app/src/main/AndroidManifest.xml:11:9-37
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /data/data/com.termux/files/home/GPS-Tracker/app/src/main/AndroidManifest.xml:14:9-17:25
+action#android.intent.action.MAIN
+ADDED from /data/data/com.termux/files/home/GPS-Tracker/app/src/main/AndroidManifest.xml:15:13-64
+	android:name
+		ADDED from /data/data/com.termux/files/home/GPS-Tracker/app/src/main/AndroidManifest.xml:15:21-62
+category#android.intent.category.LAUNCHER
+ADDED from /data/data/com.termux/files/home/GPS-Tracker/app/src/main/AndroidManifest.xml:16:13-72
+	android:name
+		ADDED from /data/data/com.termux/files/home/GPS-Tracker/app/src/main/AndroidManifest.xml:16:23-70
+uses-sdk
+INJECTED from /data/data/com.termux/files/home/GPS-Tracker/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /data/data/com.termux/files/home/GPS-Tracker/app/src/main/AndroidManifest.xml
+INJECTED from /data/data/com.termux/files/home/GPS-Tracker/app/src/main/AndroidManifest.xml
+	android:targetSdkVersion
+		INJECTED from /data/data/com.termux/files/home/GPS-Tracker/app/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /data/data/com.termux/files/home/GPS-Tracker/app/src/main/AndroidManifest.xml
